@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SecureVote F2V2</string>
+    <string name="tagline">Secure. Verified. Democratic.</string>
+    <string name="enter_voter_id">Enter your Voter ID</string>
+    <string name="verify_identity">Verify Identity</string>
+    <string name="not_registered">Not registered? Register here</string>
+    <string name="fingerprint_title">Fingerprint Verification</string>
+    <string name="fingerprint_subtitle">Place your finger on the sensor to authenticate.</string>
+    <string name="face_title">Face Verification</string>
+    <string name="face_subtitle">Look directly at the camera and blink naturally.</string>
+    <string name="voter_id_hint">Voter ID</string>
+    <string name="name_hint">Full Name</string>
+    <string name="register">Register Voter</string>
+    <string name="capture_face">Capture Face</string>
+    <string name="confirm_biometric">Confirm Fingerprint</string>
+    <string name="casting_vote">Cast Your Vote</string>
+    <string name="submit_vote">Submit Vote</string>
+    <string name="thank_you">Thank you!</string>
+    <string name="exit">Exit</string>
+    <string name="retry_scan">Retry Scan</string>
+    <string name="match_label">Match:</string>
+    <string name="registration_title">Voter Registration</string>
+    <string name="scanning">Scanning…</string>
+    <string name="please_blink">Please blink naturally during scan</string>
+</resources>

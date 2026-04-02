@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Royal Gold Theme -->
+    <color name="primary">#D4AF37</color> <!-- Royal Gold -->
+    <color name="primaryContainer">#AA8622</color>
+    <color name="onPrimary">#121212</color> <!-- Deep Black -->
+    
+    <color name="secondary">#E6C25A</color> <!-- Lighter Gold -->
+    <color name="secondaryContainer">#8A6B1A</color>
+    <color name="onSecondary">#121212</color>
+
+    <color name="background">#121212</color> <!-- Premium Black -->
+    <color name="onBackground">#FFFFFF</color> <!-- Crisp White -->
+    
+    <color name="surface">#1E1E1E</color> <!-- Dark Gray Surface -->
+    <color name="surfaceVariant">#2C2C2C</color>
+    <color name="onSurface">#E0E0E0</color>
+    <color name="onSurfaceVariant">#B0B0B0</color>
+
+    <color name="error">#CF6679</color>
+    <color name="onError">#000000</color>
+    
+    <color name="success">#388E3C</color>
+    <color name="warning">#F57C00</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

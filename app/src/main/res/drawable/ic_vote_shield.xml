@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Shield body -->
+    <path
+        android:fillColor="#6C5CE7"
+        android:pathData="M60,8 L18,28 L18,64 C18,88 60,112 60,112 C60,112 102,88 102,64 L102,28 Z" />
+    <!-- Shield highlight -->
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M60,16 L26,32 L26,64 C26,84 60,104 60,104" />
+    <!-- Lock icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,58 L50,52 A10,10 0,0,1 70,52 L70,58 L74,58 A2,2 0,0,1 76,60 L76,76 A2,2 0,0,1 74,78 L46,78 A2,2 0,0,1 44,76 L44,60 A2,2 0,0,1 46,58 Z M60,64 A4,4 0,1,0 60,72 A4,4 0,1,0 60,64 Z" />
+    <!-- Check tick on lock -->
+    <path
+        android:strokeColor="#00D2FF"
+        android:strokeWidth="3"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,70 L58,74 L67,62" />
+</vector>

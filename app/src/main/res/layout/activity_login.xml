@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp"
+        android:minHeight="@dimen/min_screen_height">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/ic_vote_shield"
+            android:contentDescription="Logo" />
+
+        <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/app_name"
+            android:textColor="@color/onBackground"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="32dp"
+            android:background="@color/primary" />
+
+        <!-- Voter ID input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilVoterId"
+            style="@style/TextInputLayout.SecureVote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Voter ID (e.g., ABC1234567)">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etVoterId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textNoSuggestions"
+                android:textColor="@color/onPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Aadhar input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilAadhar"
+            style="@style/TextInputLayout.SecureVote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Aadhaar Number (12 Digits)">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etAadhar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:imeOptions="actionDone"
+                android:maxLength="12"
+                android:textColor="@color/onPrimary" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Status message -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/error"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <!-- Verify button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Verify Identity"
+            app:cornerRadius="12dp" />
+
+        <!-- Progress -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:visibility="gone" />
+
+        <!-- Register link -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tvRegister"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/not_registered"
+            android:textColor="@color/secondary" />
+
+    </LinearLayout>
+</ScrollView>
